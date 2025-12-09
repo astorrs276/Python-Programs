@@ -1,0 +1,2 @@
+def solve(coordinates):
+    return True if len(coordinates) <= 2 else True if all(point[0] == coordinates[0][0] for point in coordinates) else all((coordinates[i][1] - coordinates[0][1]) / (coordinates[i][0] - coordinates[0][0]) == (coordinates[1][1] - coordinates[0][1]) / (coordinates[1][0] - coordinates[0][0]) for i in range(2, len(coordinates)))
