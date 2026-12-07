@@ -1,4 +1,4 @@
-from hub import port, light_matrix
+"""from hub import port, light_matrix
 import color_sensor
 import color
 import runloop
@@ -40,3 +40,4 @@ async def main():
 
 # Call the main function
 runloop.run(main())
+"""
