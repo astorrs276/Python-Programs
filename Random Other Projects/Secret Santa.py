@@ -143,6 +143,9 @@ def new_circle():
 
     display_pairings(full_circle)
 
+    print("\033[H\033[2J", end="")
+    print("Make sure to clear your terminal after this program finishes in order to fully hide the output")
+
     encode_circle(full_circle)
 
 def main():
